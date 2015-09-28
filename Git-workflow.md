@@ -8,8 +8,8 @@ Create branch from current "development" branch to start working</p>
 <p>2) make changes</p>
 <p>3) git add .(add all untracked file in current repo for commit)
 git add -u (add all modified files for commit )</p>
-<p>4)git commit -m "I <3 u"</p>
-create commit to save changes
+<p>4)git commit -m "the best fix"</p>
+creates commit to save changes
 <p>5) make commits for your changes</p>
 <p>6) git push origin the_best_feature</p>
 <p>7) create pull request from you branch into "development" branch</p>
