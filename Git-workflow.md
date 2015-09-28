@@ -15,7 +15,8 @@ git add -u (add all modified files for commit)
 4)git commit -m "the best fix"
 creates commit to save changes
 
-5) make commits for your changes
+5) make several commits to achieve aim of task
+commit only working code
 
 6) git push origin the_best_feature
 
