@@ -16,6 +16,7 @@ git add -u (add all modified files for commit)
 creates commit to save changes
 
 5) make several commits to achieve aim of task
+
 commit only working code
 
 6) git push origin the_best_feature
