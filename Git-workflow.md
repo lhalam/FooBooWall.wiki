@@ -1,5 +1,4 @@
-<p>Could read about git here http://git-scm.com/book/ru/v1/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5
-<p>download git you could here https://git-scm.com/downloads</p>
+<p>Could read about git here [git book](http://git-scm.com/book/ru/v1/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 <p>download git you could here https://git-scm.com/downloads)</p>
 
 <p>Workflow to work with git</p>
 <p>1) git checkout -b the_best_feature 
