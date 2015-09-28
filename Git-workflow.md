@@ -25,4 +25,4 @@ commit only working code
 
 8) profit
 
-First 3 chapters is enough for understanding
+First 3 chapters of git book is enough for understanding
