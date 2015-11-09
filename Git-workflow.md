@@ -1,28 +1,27 @@
-Could read about git here [git book](http://git-scm.com/book/ru/v1/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)
-download git you could here https://git-scm.com/downloads
+# Git workflow
 
-Workflow to work with git
+1. Create a new branch using the current "development" branch: `git checkout -b my_branch_name`
 
-1) git checkout -b the_best_feature 
-"the_best_feature" is the name for branch
-Create branch from current "development" branch to start working
+2. Write code, make changes etc.
 
-2) make changes
+3. Add all untracked files in the current repository to the commit: `git add .`
 
-3) git add .(add all untracked file in current repo for commit)
-git add -u (add all modified files for commit)
+4. Add all modified files to the commit: `git add -u`
 
-4)git commit -m "the best fix"
-creates commit to save changes
+5. Create a commit to save your changes: `git commit -m 'My commit message!'`
 
-5) make several commits to achieve aim of task
+6. Create several commits until your task is completed. NB: only commit working code!
 
-commit only working code
+7. Push your changes to the remote repository: `git push origin my_branch_name`
 
-6) git push origin the_best_feature
+8. Create a pull request to merge your branch into the current "development" branch.
 
-7) create pull request from you branch into "development" branch
+9. ???
 
-8) profit
+10. PROFIT
 
-First 3 chapters of git book is enough for understanding
+# Additional information
+
+[Online Git tutorial (rus.)](http://git-scm.com/book/ru/v1/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5) _(Read the first 3 chapters to understand the basic workflow)_
+
+[Git downloads](https://git-scm.com/downloads)
